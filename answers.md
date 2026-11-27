@@ -2,7 +2,7 @@
 
 ชื่อ-สกุล: Nontaphat Petgorn  
 รหัสนักศึกษา: 67115253  
-ลิงก์ repo: [ใส่ลิงก์ GitHub ของ Lab L2 หลังจาก Push]
+ลิงก์ repo: https://github.com/peet480312/lab02_grade
 
 ## Q1 · ลำดับเงื่อนไข
 
